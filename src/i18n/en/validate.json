@@ -1,0 +1,7 @@
+{
+  "usernameNotEmpty": "The username cannot be empty",
+  "passwordNotEmpty": "Password cannot be empty",
+  "passwordNotLessThan6": "The password cannot be less than 6 characters",
+  "codeError": "Verification code error",
+  "codeExpired": "Verification code expired"
+}

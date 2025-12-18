@@ -1,0 +1,7 @@
+{
+  "usernameNotEmpty": "用户名不能为空",
+  "passwordNotEmpty": "密码不能为空",
+  "passwordNotLessThan6": "密码不能少于 5 位",
+  "codeError": "验证码错误",
+  "codeExpired": "验证码过期"
+}

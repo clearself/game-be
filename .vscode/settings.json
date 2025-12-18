@@ -1,0 +1,4 @@
+{
+  "editor.tabSize": 2, // Tab 的大小 2个空格
+  "editor.formatOnSave": true, // 保存是格式化
+}
